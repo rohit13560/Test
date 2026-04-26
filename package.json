@@ -1,0 +1,22 @@
+{
+  "name": "qualys-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP Server for Qualys Security Platform APIs",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "axios": "^1.7.0",
+    "xml2js": "^0.6.2",
+    "dotenv": "^16.4.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["qualys", "mcp", "security", "vulnerability", "vmdr"],
+  "license": "MIT"
+}
